@@ -1,0 +1,26 @@
+# 编译与构建产物
+build/
+dist/
+*.exe
+*.dll
+*.obj
+*.o
+*.out
+
+# Python 缓存与虚拟环境
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 临时测试图像与系统杂项
+temp_test/
+*.tmp
+Thumbs.db
+.DS_Store
+
+# 编辑器个人配置（如需保留共享配置可酌情调整）
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
